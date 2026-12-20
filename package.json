@@ -1,8 +1,8 @@
 {
-  "name": "sorting-visualizer",
+  "name": "sorting-visualiser",
   "version": "2.0.0",
   "description": "Sorting, X-rayed · 3D — interactive 3D sorting lessons, quizzes, and live sandbox",
-  "homepage": "https://rahul-chauhan21.github.io/SortingVisualizer",
+  "homepage": "https://rahul-chauhan21.github.io/sorting-visualiser",
   "type": "module",
   "private": true,
   "scripts": {
