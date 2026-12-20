@@ -1,92 +1,37 @@
-[![GitHub license](https://img.shields.io/github/license/Rahul-Chauhan21/SortingVisualizer)](https://github.com/Rahul-Chauhan21/SortingVisualizer/blob/master/LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/Rahul-Chauhan21/SortingVisualizer)](https://github.com/Rahul-Chauhan21/SortingVisualizer/issues)
-[![GitHub stars](https://img.shields.io/github/stars/Rahul-Chauhan21/SortingVisualizer)](https://github.com/Rahul-Chauhan21/SortingVisualizer/stargazers)
-[![Linkedin](https://img.shields.io/badge/opensource-linkedin-blue.svg?style=flat-square)](https://www.linkedin.com/in/rahul-chauhan-80a32b194/)
+# Sorting, X-rayed · 3D
 
-<!-- PROJECT LOGO -->
-<br />
+An interactive 3D sorting visualizer and lesson app ported to the paper-and-ink Three.js architecture of [Android, X-rayed](https://android-visualiser.vercel.app/).
 
-<h1 align="center">Sorting Visualizer App</h1>
-    
-<p align="center">   
-<img src="https://user-images.githubusercontent.com/48623131/93720195-28265d80-fba5-11ea-8b81-1387f210d1b2.png" 
-width="600" height="300">
-<br/>
-<img src="https://user-images.githubusercontent.com/48623131/94051619-6a45de00-fdf5-11ea-8674-613b4b05eb1c.gif" width= "600" height="300">
-</p>
-<p align="center">
-    <br />
-    <a href="https://github.com/Rahul-Chauhan21/SortingVisualizer/blob/master/README.md"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="https://rahul-chauhan21.github.io/SortingVisualizer/">View Website</a>
-    ·
-    <a href="https://github.com/Rahul-Chauhan21/SortingVisualizer/issues">Report Bug</a>
-</p>
+Zero build step: static ES modules + Three.js 0.170 loaded through an importmap.
 
-<!-- TABLE OF CONTENTS -->
+## What's Inside
 
-## Table of Contents
+- **6 Guided 3D Lessons** with synchronized code highlighting, animated SVG wires linking active lines to 3D bars/nodes, guess-first checkpoints, quizzes, XP, streaks, and badges:
+  1. Bubble Sort (with naive vs. early-exit toggle)
+  2. Insertion Sort (with random vs. nearly-sorted toggle)
+  3. Merge Sort (with live 3D `aux[]` buffer lane)
+  4. Quick Sort — two-pointer partition (with balanced vs. already-sorted bad-pivot toggle)
+  5. Heap Sort (dual synchronized 3D binary max-heap tree + backing array strip)
+  6. Choosing a Sort (3D complexity, memory, stability & hybrid library comparison)
+- **Live 3D Sorting Sandbox** (`#/sandbox`):
+  - Visualize Merge, Quick, Heap, Insertion, and Bubble Sort in 3D
+  - Adjust array size (`6`–`36` bars), speed, and input shape (`Random`, `Nearly sorted`, `Reversed`, `Few unique`)
+  - Play, pause, scrub the timeline, or step backward/forward (`←` / `→`, `Space`, `R`) with live code highlighting and musical WebAudio tones
+  - Built-in 500-trial randomized correctness verifier across all 5 algorithms
 
-- [About the Project](#about-the-project)
-- [Built With](#built-with)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+## Run Locally
 
-<!-- ABOUT THE PROJECT -->
+```bash
+npm start
+# Open http://localhost:8735/
+```
 
-## About The Project
+## Run Tests
 
-The project is build upon [React](https://reactjs.org/) library and serves as a visualization tool for different sorting
-algorithms. Currently the user is able to visualize Merge Sort, Quick Sort(Hoare Partition), Heap Sort, Insertion Sort and Bubble Sort.
-<br/>
-The project is hosted on [Github pages](https://rahul-chauhan21.github.io/SortingVisualizer/).
-
-## Built With
-
-Following technologies are used in the project.
-
-- HTML 5
-- CSS 3
-- Bootstrap 4
-- React Js
-- Reactstrap
-
-<!-- CONTRIBUTING -->
-
-## Contributing
-
-Contributions are what make the open source community such an amazing place to be learn, inspire, and create. Any contributions you make are **greatly appreciated**. 🙌🙌
-
-1. Fork the Project
-2. Clone the repo(`https://github.com/Rahul-Chauhan21/SortingVisualizer.git`)
-3. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-4. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-5. Push to the Branch (`git push origin feature/AmazingFeature`)
-6. Open a Pull Request(`https://github.com/Rahul-Chauhan21/SortingVisualizer/pulls`)
-
-In case you found a bug 🐛
-
-Open an issue (`https://github.com/Rahul-Chauhan21/SortingVisualizer/issues`)<br/>
-Or
-[Contact me](#contact)
-
-<!-- LICENSE -->
+```bash
+npm test
+```
 
 ## License
 
-Distributed under [MIT License](https://github.com/Rahul-Chauhan21/SortingVisualizer/blob/master/LICENSE) © 2020 Rahul Chauhan. See `LICENSE` for more information.
-
-<!-- CONTACT -->
-
-## Contact
-
-Rahul Chauhan : [Gmail](mailto:crahul1721@gmail.com) - [Linkedin](https://www.linkedin.com/in/rahul-chauhan-80a32b194/)
-
-Project Link : [https://github.com/Rahul-Chauhan21/SortingVisualizer](https://github.com/Rahul-Chauhan21/SortingVisualizer)
-
-<br/>
-<p align="center">
-<a href="https://github.com/clementmihailescu"><strong>Special Thanks to Clement</strong></a>
- </p>
+MIT © Rahul Chauhan
