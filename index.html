@@ -276,10 +276,6 @@ pre.code .kw { color: #a63f25; font-weight: 700; } pre.code .fn { color: #255a91
 .sb-legend span { display: inline-flex; align-items: center; gap: 5px; }
 .sb-legend i { width: 12px; height: 12px; border-radius: 4px; border: 1.5px solid var(--ink); display: inline-block; }
 .sb-scrub { padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
-.sb-test-card { margin-top: 10px; font: 500 11.5px/1.6 var(--mono); background: #2b2420; color: #efe6d9; border: 1.5px solid var(--ink); border-radius: 12px; padding: 10px 12px; box-shadow: 0 3px 0 var(--ink); white-space: pre-wrap; display: none; }
-.sb-test-card.on { display: block; animation: pop .3s; }
-.sb-test-card .ok { color: #bfe0a3; font-weight: 700; }
-.sb-test-card .fail { color: #f8ccd6; font-weight: 700; }
 
 @keyframes pop { 0% { transform: scale(.92); } 60% { transform: scale(1.03); } 100% { transform: none; } }
 @keyframes shake { 0%,100% { transform: none; } 20% { transform: translateX(-6px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(3px); } }

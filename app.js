@@ -1,7 +1,7 @@
 // App shell: routing, home, 3D lesson player (code + 3D + guess-first), quiz, XP,
 // and the interactive 3D Sorting Sandbox (play/pause, step, scrub, presets & self-test).
 import { LESSONS, HERO } from './lessons/index.js';
-import { ALGO_META, ALGO_LIST, TRACERS, generateArray, runSelfTests } from './algorithms.js';
+import { ALGO_META, ALGO_LIST, TRACERS, generateArray } from './algorithms.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const view = $('#view');
@@ -777,12 +777,6 @@ function renderSandbox(algoParam) {
         </div>
         <div class="keys"><kbd>Space</kbd> play/pause · <kbd>←</kbd><kbd>→</kbd> step · <kbd>R</kbd> shuffle</div>
       </div>
-      <div class="panel card">
-        <div class="sphead"><span>CORRECTNESS CHECK</span><span class="tag2 t-concept">5 ALGOS</span></div>
-        <p class="pbody" style="margin:8px 0 10px">Verify Merge, Quick, Heap, Insertion and Bubble Sort against 100 random arrays (including negatives &amp; duplicates).</p>
-        <button class="btn sm amber" id="sb-test" style="width:100%">🧪 Test all 5 algorithms (100×)</button>
-        <div class="sb-test-card" id="sb-test-out"></div>
-      </div>
     </div>
   </div>`;
 
@@ -880,18 +874,6 @@ function renderSandbox(algoParam) {
       SB.idx++;
       drawSandboxFrame({ sound: true, fast: true });
     }
-  };
-
-  $('#sb-test').onclick = () => {
-    const out = $('#sb-test-out');
-    const results = runSelfTests(100);
-    const allOk = results.every((r) => r.ok);
-    out.innerHTML =
-      results
-        .map((r) => `<span class="${r.ok ? 'ok' : 'fail'}">${r.ok ? '✓' : '✗'} ${r.name.padEnd(10)} ${r.passed}/${r.trials} (${r.ms} ms)</span>`)
-        .join('\n') + `\n<b>${allOk ? 'All 500 randomized arrays sorted cleanly.' : 'Failures detected.'}</b>`;
-    out.classList.add('on');
-    beep(allOk ? 'right' : 'wrong');
   };
 
   scrollTo(0, 0);

@@ -17,7 +17,6 @@ Zero build step: static ES modules + Three.js 0.170 loaded through an importmap.
   - Visualize Merge, Quick, Heap, Insertion, and Bubble Sort in 3D
   - Adjust array size (`6`–`36` bars), speed, and input shape (`Random`, `Nearly sorted`, `Reversed`, `Few unique`)
   - Play, pause, scrub the timeline, or step backward/forward (`←` / `→`, `Space`, `R`) with live code highlighting and musical WebAudio tones
-  - Built-in 500-trial randomized correctness verifier across all 5 algorithms
 
 ## Run Locally
 
