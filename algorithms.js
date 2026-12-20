@@ -1,4 +1,4 @@
-// Pure sorting algorithms (all 5 from the original SortingVisualizer) with
+// Pure sorting algorithms (Merge, Quick, Heap, Insertion, Bubble) with
 // deterministic step-by-step trace generation for the 3D Sandbox and unit tests.
 // Every step snapshot is immutable so users can play, pause, scrub, and step backward.
 
